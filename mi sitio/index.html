@@ -1,0 +1,137 @@
+HTML
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Érase una vez en Córdoba</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght=500;600;700&family=Poppins:wght=300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="wrap-main">
+
+    <nav>
+    <div class="menu">
+        <a href="#inicio">Inicio</a>
+        <a href="#mapa">Mapa</a>
+        <a href="#lugares">Recorrido</a>
+        <a href="#historias">historias</a>
+        <a href="autora.html">Dato de autora</a>
+        <a href="juego.html">Juego</a>
+    </div>
+</nav>
+
+    <section class="hero" id="inicio">
+        <div class="video-container">
+            <video autoplay muted loop playsinline class="video-fondo">
+                <source src="video/video portada de cordoba.mp4" type="video/mp4">
+                <a href="juego.html">Juego</a>
+            </video>
+        </div>
+
+        <div class="overlay">
+            <h1>Érase una vez en Córdoba...</h1>
+            <a href="#explicacion" class="boton">Ver más</a>
+        </div>
+    </section>
+
+    <section class="explicacion" id="explicacion">
+        <p>Te invitamos a recorrer los lugares más emblemáticos de la ciudad desde una perspectiva totalmente diferente. Si amás aprender y siempre estás buscando nuevas experiencias, este espacio es para vos. A través de la mística de las leyendas y los mitos urbanos, vas a redescubrir los puntos más icónicos de Córdoba. ¡Preparate para viajar y conocer la ciudad desde adentro!
+        </p>
+    </section>
+
+    <section id="mapa">
+        <h2>Mapa del recorrido</h2>
+        
+        <p class="texto-instructivo">
+            Haciendo clic en cada punto del mapa tendrán acceso a Google Maps para poder seguir la ubicación en tiempo real y el recorrido de forma organizada.
+        </p>
+
+        <iframe 
+            title="Mapa Recorrido Leyendas" 
+            src="https://view.genially.com/6a0214dfe2cae4e87409ee63" 
+            allowfullscreen="true" 
+            webkitallowfullscreen="true" 
+            mozallowfullscreen="true">
+        </iframe>
+    </section>
+
+    <section id="lugares">
+        <h2>Lugares del recorrido</h2>
+         <p class="texto-instructivo">
+          Haciendo clic en "info" podran leer un parrafo breve acerca de los lugares del mapa
+        </p>
+        <div style="width: 100%;">
+            <iframe 
+                title="Línea de tiempo / Lugares" 
+                src="https://view.genially.com/6a021e34d3e63dcd4ca5d7ed" 
+                allowfullscreen="true" 
+                webkitallowfullscreen="true" 
+                mozallowfullscreen="true">
+            </iframe>
+        </div>
+    </section>
+
+    <section id="historias">
+        <h2>Audio leyendas</h2>
+        <p>
+            Mediante estos audios podrán escuchar las historias que representan a cada punto del recorrido.
+        </p>
+
+        <div style="display: flex; flex-direction: column; gap: 25px;">
+            
+            <div class="reproductor-item">
+                <h3>Leyenda 1: La pelada de la Cañada</h3>
+                <audio controls>
+                    <source src="audio/pelada de la cañada.mp4" type="audio/mpeg">
+                    Tu navegador no soporta el elemento de audio.
+                </audio>
+            </div>
+
+            <div class="reproductor-item">
+                <h3>Leyenda 2: El chancho Benedicto</h3>
+                <audio controls>
+                    <source src="audio/chancho benedicto.mp4" type="audio/mpeg">
+                    Tu navegador no soporta el elemento de audio.
+                </audio>
+            </div>
+
+            <div class="reproductor-item">
+                <h3>Leyenda 3: Fantasmas en el Monserrat</h3>
+                <audio controls>
+                    <source src="audio/monserrat.mp4" type="audio/mpeg">
+                    Tu navegador no soporta el elemento de audio.
+                </audio>
+            </div>
+
+            <div class="reproductor-item">
+                <h3>Leyenda 4: El fantasma de "Facundo Quiróga"</h3>
+                <audio controls>
+                    <source src="audio/cabildo.mp4" type="audio/mpeg">
+                    Tu navegador no soporta el elemento de audio.
+                </audio>
+            </div>
+
+            <div class="reproductor-item">
+                <h3>Leyenda 5: Rita Warcalde</h3>
+                <audio controls>
+                    <source src="audio/rita warcalde.mp4" type="audio/mpeg">
+                    Tu navegador no soporta el elemento de audio.
+                </audio>
+            </div>
+
+        </div>
+    </section>
+
+   <footer style="background-color: #1a1a1a; padding: 20px; text-align: center;">
+        <p id="footer" style="color: #ffffff; font-family: 'Poppins', sans-serif; font-weight: 400; font-size: 16px; margin: 4px 0;">
+            Érase una vez en Córdoba — 2026
+        </p>
+        <p style="color: #ffffff; font-family: 'Poppins', sans-serif; font-weight: 300; font-size: 13px; margin: 4px 0; opacity: 0.7;">
+            Licenciatura en Publicidad | Universidad Blas Pascal
+        </p>
+    </footer>
+
+    </div> </body>
+</html>
